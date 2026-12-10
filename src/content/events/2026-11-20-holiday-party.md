@@ -3,7 +3,7 @@ title: Holiday Party
 date: 2026-12-09T18:30:00
 endDate: ''
 location: Dee Jay's BBQ Ribs & Grille
-featured: true
+featured: false
 draft: false
 ---
 
