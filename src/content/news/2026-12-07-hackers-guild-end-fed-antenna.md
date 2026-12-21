@@ -7,20 +7,31 @@ draft: false
 ---
 
 Gary, KB3GUZ, has spent the last couple of weeks getting an end-fed half-wave antenna set up at the Hackers Guild. As of December 7, the antenna is mostly complete and is producing good results in its initial beacon tests.
-![Overview of the end-fed antenna wire run from the Hackers Guild across the creek](/uploads/2026-12-07-hackers-guild-antenna-span.jpg)
+
+![Rooftop antenna setup with red and blue tubing running across the Hackers Guild roof](/uploads/2026-12-07-hackers-guild-antenna-rooftop.jpg)
 
 The work has been incremental. Gary coordinated the antenna installation and testing, while Ed DeHart supplied the last two pieces of coax needed to finish the run. The email thread from November 27 through December 7 includes progress updates, photos, and screenshots from the tests.
 ![Antenna and coax connections mounted beside the Hackers Guild](/uploads/2026-12-07-hackers-guild-antenna-cable-panel.jpg)
 
 ![End-fed wire connection on the antenna panel](/uploads/2026-12-07-hackers-guild-antenna-feedpoint.jpg)
 
-The early results are encouraging. The screenshots show beacon reports on both 20 and 40 meters. The 20-meter test includes stations across North America and a report from EA8BFK in the Canary Islands. The 40-meter test includes stations across the United States and Canada. These are test results, not a final performance report, but they show that the antenna is making it onto the bands. The test used a 0.5-watt WSPR transmitter for a short time. A longer, multi-day test is still forthcoming.
+![Close-up of the rooftop antenna connections with the outer cover removed](/uploads/2026-12-07-hackers-guild-antenna-rooftop-closeup.jpg)
 
-![20-meter end-fed antenna beacon test](/uploads/2026-12-07-hackers-guild-antenna-20m-beacon-test.jpg)
+For the initial tests, the WSPR beacon was a Raspberry Pi Zero fitted with a TAPR HAT, transmitting at just 0.1 watt (100 mW).
 
-![40-meter end-fed antenna beacon test](/uploads/2026-12-07-hackers-guild-antenna-40m-beacon-test.jpg)
+![Raspberry Pi Zero in a blue case with the TAPR WSPR beacon board and antenna coax attached](/uploads/2026-12-07-hackers-guild-antenna-wspr-beacon.jpg)
 
-There is still some work to do. Gary recommends adding common-mode chokes at the lightning arrestor and at the radio. Wire clamps also need to be installed on the block wall along the left side of the building, but that work would require a ladder on the platform over the creek. He recommends waiting until any additional dipole or VHF/UHF antenna wires are installed, rather than making two trips into the same awkward spot.
+The early results are encouraging. The 20-meter test includes stations across North America and a report from EA8BFK in the Canary Islands. The 40-meter test includes stations across the United States and Canada. These short tests show that the antenna is getting out on both bands.
+
+![WSPR reception map showing reports across North America and as far away as Brazil and the eastern Atlantic](/uploads/2026-12-07-hackers-guild-antenna-wspr-map.jpg)
+
+### WSPR update: December 14 to 20, 2026
+
+Over the week, 167 receiving callsigns submitted 3,533 spots for the 100 mW W3HGP beacon on 40 and 20 meters, according to [WSPR Live](https://wspr.live/). On 40 meters, 161 receiving callsigns submitted 3,513 spots over five days. The farthest report came from PY2PE in Brazil, about 7,895 km (4,900 miles) away. On 20 meters, nine receiving callsigns submitted 20 spots, all on December 20. The bands had different reporting windows, so the spot counts are not a head-to-head comparison.
+
+### Remaining installation work
+
+Gary recommends adding common-mode chokes at the lightning arrestor and at the radio. Wire clamps also need to be installed on the block wall along the left side of the building, but that work would require a ladder on the platform over the creek. He recommends waiting until any additional dipole or VHF/UHF antenna wires are installed, rather than making two trips into the same awkward spot.
 
 If we want to finish the additional work before Winter Field Day, we should probably do it soon. The antenna is usable enough to test now, but it still needs those final installation details.
 
