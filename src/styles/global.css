@@ -80,7 +80,7 @@ a:hover { text-decoration: underline; }
 
 p { margin: 0 0 1rem; }
 
-img { max-width: 100%; height: auto; }
+img, video { max-width: 100%; height: auto; }
 
 .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 1.25rem; }
 
