@@ -17,6 +17,10 @@ The work has been incremental. Gary coordinated the antenna installation and tes
 
 ![Close-up of the rooftop antenna connections with the outer cover removed](/uploads/2026-12-07-hackers-guild-antenna-rooftop-closeup.jpg)
 
+![End-fed antenna wire running through bare tree branches](/uploads/2026-12-07-hackers-guild-antenna-tree-span.jpg)
+
+![Antenna support ropes tied off to cleats on a tree beside the creek](/uploads/2026-12-07-hackers-guild-antenna-tree-tie-off.jpg)
+
 For the initial tests, the WSPR beacon was a Raspberry Pi Zero fitted with a TAPR HAT, transmitting at just 0.1 watt (100 mW).
 
 ![Raspberry Pi Zero in a blue case with the TAPR WSPR beacon board and antenna coax attached](/uploads/2026-12-07-hackers-guild-antenna-wspr-beacon.jpg)
