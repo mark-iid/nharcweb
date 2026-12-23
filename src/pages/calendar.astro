@@ -5,9 +5,16 @@ import PageHeader from '../components/PageHeader.astro';
 
 const all = await getCollection('events', ({ data }) => !data.draft);
 
-// "Today" is resolved at build time; a daily scheduled rebuild keeps it current.
-const now = new Date();
-const today = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+// "Today" is resolved at build time in Pittsburgh local time so evening builds
+// don't drop same-day events early; a daily scheduled rebuild keeps it current.
+const etParts = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'America/New_York',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+}).formatToParts(new Date());
+const etPart = (type: string) => Number(etParts.find((p) => p.type === type)!.value);
+const today = new Date(Date.UTC(etPart('year'), etPart('month') - 1, etPart('day')));
 const dayOf = (d: Date) => new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()));
 const isUpcoming = (e: (typeof all)[number]) => dayOf(e.data.endDate ?? e.data.date) >= today;
 

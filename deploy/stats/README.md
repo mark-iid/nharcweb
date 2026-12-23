@@ -15,8 +15,10 @@ too. There's no second list to keep in sync.
 ## Install
 
 ```sh
-ssh mark@nharc.org 'bash -s' < deploy/stats/install.sh   # from a checkout
-# or, on the server, from a copy of this directory:
+# from a checkout on your Mac (copies deploy/ so sibling config and unit files are present):
+scp -r deploy/ mark@nharc.org:/tmp/nharc-deploy
+ssh mark@nharc.org 'sudo /tmp/nharc-deploy/stats/install.sh && rm -rf /tmp/nharc-deploy'
+# or, on the server, from a copy of deploy/stats/:
 sudo ./install.sh
 ```
 

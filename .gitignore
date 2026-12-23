@@ -24,3 +24,6 @@ temppics/
 # Python bytecode (deploy/oauth-relay.py)
 __pycache__/
 *.pyc
+
+# Local email exports (avoid committing private messages to a public repo)
+*.eml

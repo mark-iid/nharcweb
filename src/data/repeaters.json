@@ -25,7 +25,7 @@
       "callsign": "W3EXW C",
       "band": "2 m",
       "mode": "D-STAR",
-      "tone": "88.5 Hz",
+      "tone": "",
       "power": "20 watts",
       "location": "WQED-TV, Oakland",
       "notes": "Hosts the Western PA D-STAR net; links to REF063C."
@@ -58,7 +58,7 @@
       "tone": "88.5 Hz",
       "power": "30 W",
       "location": "Hampton Township",
-      "notes": "The club's smallest repeater. Bridgecom equipment. On  StarLink, linked with the PA220 hub 29370."
+      "notes": "The club's smallest repeater. Bridgecom equipment. On AllStarLink, linked with the PA220 hub 29370."
     },
     {
       "frequency": "146.610",
@@ -78,7 +78,7 @@
       "tone": "131.8 Hz",
       "power": "20 watts",
       "location": "WQED TV",
-      "notes": "On AllStarLink, linked the PA220 hub 29370."
+      "notes": "On AllStarLink, linked to the PA220 hub 29370."
     },
     {
       "frequency": "444.950",
@@ -88,7 +88,7 @@
       "tone": "131.8 Hz",
       "power": "75 watts",
       "location": "Carrick",
-      "notes": "Currently this repeater needs to be replaced. The replace ment repeater is waiting to be installed."
+      "notes": "Currently this repeater needs to be replaced. The replacement repeater is waiting to be installed."
     }
   ]
 }

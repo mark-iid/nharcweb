@@ -4,8 +4,12 @@
 #   Caddy JSON access log  ->  nightly GoAccess run  ->  /stats (basic auth)
 #
 # Idempotent — safe to re-run after changing goaccess.conf or the units.
+# Must be run from a directory that includes the sibling deploy/ files
+# (goaccess.conf, ../oauth-relay.py, and the systemd units).
 # Usage (on the server):  sudo ./install.sh
-#         or from your Mac: ssh mark@nharc.org 'bash -s' < deploy/stats/install.sh
+#         or from your Mac:
+#           scp -r deploy/ mark@nharc.org:/tmp/nharc-deploy
+#           ssh mark@nharc.org 'sudo /tmp/nharc-deploy/stats/install.sh && rm -rf /tmp/nharc-deploy'
 set -euo pipefail
 
 GOACCESS_VERSION=1.9.4

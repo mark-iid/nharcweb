@@ -5,7 +5,7 @@ import sanitizeHtml from 'sanitize-html';
 import type { APIContext } from 'astro';
 import site from '../data/site.json';
 
-const parser = new MarkdownIt();
+const parser = new MarkdownIt({ html: true });
 
 // Feed readers fetch the XML on its own, with no page around it, so every link
 // and image has to carry the full origin. Astro's content is authored with

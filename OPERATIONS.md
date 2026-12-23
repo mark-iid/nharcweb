@@ -368,7 +368,7 @@ choice was made. The short version:
 | Report | `/var/www/nharc-stats/index.html` → `/stats` |
 | Gate | `forward_auth` → the OAuth relay's `/auth/stats/verify` |
 | Session key | `SESSION_SECRET` in `/etc/nharc-oauth.env`, and not in git since this repo is public |
-| Install / re-install | `ssh mark@nharc.org 'bash -s' < deploy/stats/install.sh` |
+| Install / re-install | Copy `deploy/` to the server and run `sudo ./stats/install.sh` (see `deploy/stats/README.md`) |
 
 Three gotchas worth knowing before you touch any of it:
 

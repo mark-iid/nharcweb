@@ -12,7 +12,7 @@ interface Props {
 }
 const { title, description, image, noindex } = Astro.props;
 const fullTitle = title ? `${title} — ${site.shortName} (${site.callsign})` : `${site.clubName} — ${site.callsign}`;
-const desc = description ?? site.tagline;
+const desc = description || site.tagline;
 // Absolute URLs for social cards / canonical — resolved against `site` in astro.config,
 // so they update automatically when the domain changes at cutover.
 const canonical = new URL(Astro.url.pathname, Astro.site).href;

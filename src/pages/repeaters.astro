@@ -36,7 +36,7 @@ const w3pgh = repeaters.filter((r) => r.callsign.startsWith('W3PGH'));
     <div class="table-scroll">
       <table class="data">
         <thead>
-          <tr><th>Frequency</th><th>Band</th><th>Mode</th><th>Tone</th><th>Location</th></tr>
+          <tr><th>Frequency</th><th>Band</th><th>Mode</th><th>Tone</th><th>Power</th><th>Location</th><th>Notes</th></tr>
         </thead>
         <tbody>
           {w3pgh.map((r) => (
@@ -45,7 +45,9 @@ const w3pgh = repeaters.filter((r) => r.callsign.startsWith('W3PGH'));
               <td>{r.band}</td>
               <td>{r.mode}</td>
               <td>{r.tone || '—'}</td>
+              <td>{r.power || '—'}</td>
               <td>{r.location || '—'}</td>
+              <td>{r.notes || '—'}</td>
             </tr>
           ))}
         </tbody>

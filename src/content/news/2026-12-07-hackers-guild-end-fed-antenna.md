@@ -8,26 +8,26 @@ draft: false
 
 Gary, KB3GUZ, has spent the last couple of weeks getting an end-fed half-wave antenna set up at the Hackers Guild. As of December 7, the antenna is mostly complete and is producing good results in its initial beacon tests.
 
-![Rooftop antenna setup with red and blue tubing running across the Hackers Guild roof](/uploads/2026-12-07-hackers-guild-antenna-rooftop.jpg)
+![Rooftop antenna setup with red and blue tubing running across the Hackers Guild roof](/uploads/2026-12-07-hackers-guild-antenna-rooftop.webp)
 
 The work has been incremental. Gary coordinated the antenna installation and testing, while Ed DeHart supplied the last two pieces of coax needed to finish the run. The email thread from November 27 through December 7 includes progress updates, photos, and screenshots from the tests.
-![Antenna and coax connections mounted beside the Hackers Guild](/uploads/2026-12-07-hackers-guild-antenna-cable-panel.jpg)
+![Antenna and coax connections mounted beside the Hackers Guild](/uploads/2026-12-07-hackers-guild-antenna-cable-panel.webp)
 
-![End-fed wire connection on the antenna panel](/uploads/2026-12-07-hackers-guild-antenna-feedpoint.jpg)
+![End-fed wire connection on the antenna panel](/uploads/2026-12-07-hackers-guild-antenna-feedpoint.webp)
 
-![Close-up of the rooftop antenna connections with the outer cover removed](/uploads/2026-12-07-hackers-guild-antenna-rooftop-closeup.jpg)
+![Close-up of the rooftop antenna connections with the outer cover removed](/uploads/2026-12-07-hackers-guild-antenna-rooftop-closeup.webp)
 
-![End-fed antenna wire running through bare tree branches](/uploads/2026-12-07-hackers-guild-antenna-tree-span.jpg)
+![End-fed antenna wire running through bare tree branches](/uploads/2026-12-07-hackers-guild-antenna-tree-span.webp)
 
-![Antenna support ropes tied off to cleats on a tree beside the creek](/uploads/2026-12-07-hackers-guild-antenna-tree-tie-off.jpg)
+![Antenna support ropes tied off to cleats on a tree beside the creek](/uploads/2026-12-07-hackers-guild-antenna-tree-tie-off.webp)
 
 For the initial tests, the WSPR beacon was a Raspberry Pi Zero fitted with a TAPR HAT, transmitting at just 0.1 watt (100 mW).
 
-![Raspberry Pi Zero in a blue case with the TAPR WSPR beacon board and antenna coax attached](/uploads/2026-12-07-hackers-guild-antenna-wspr-beacon.jpg)
+![Raspberry Pi Zero in a blue case with the TAPR WSPR beacon board and antenna coax attached](/uploads/2026-12-07-hackers-guild-antenna-wspr-beacon.webp)
 
 The early results are encouraging. The 20-meter test includes stations across North America and a report from EA8BFK in the Canary Islands. The 40-meter test includes stations across the United States and Canada. These short tests show that the antenna is getting out on both bands.
 
-![WSPR reception map showing reports across North America and as far away as Brazil and the eastern Atlantic](/uploads/2026-12-07-hackers-guild-antenna-wspr-map.jpg)
+![WSPR reception map showing reports across North America and as far away as Brazil and the eastern Atlantic](/uploads/2026-12-07-hackers-guild-antenna-wspr-map.webp)
 
 ### WSPR update: December 14 to 20, 2026
 
