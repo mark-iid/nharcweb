@@ -15,8 +15,10 @@ license or upgrading an existing one, **by reservation only**.
 ## Fees
 
 - **$15** exam session fee, paid in cash to the VE team at the session.
-- **$35** FCC application fee for a **new license**, paid **directly to the FCC** after you
-  pass (not collected at the session). Upgrades have no FCC fee.
+- FCC application fee for a **new license**: **$35 through January 26, 2027; $45 starting
+  January 27, 2027** ([FCC final rule](https://www.govinfo.gov/content/pkg/FR-2026-12-28/html/2026-26317.htm)).
+  Pay **directly to the FCC** after you pass (not collected at the session).
+  Upgrades have no FCC fee.
 - If you're under 18, ask the VE team about a special ARRL offer when you reserve.
 
 ## Reserve your seat
@@ -72,7 +74,7 @@ for each session, so if no one has reserved by then, they may not be available.
 The VE team sends your paperwork in for processing. Allow up to 10 days for your new or
 upgraded license to show up in the FCC's license database.
 
-- **First license:** the FCC emails you a link to pay the $35 application fee, and your
+- **First license:** the FCC emails you a link to pay the application fee listed above, and your
   license is issued once that's paid. You can't transmit until your call sign appears in
   the FCC database.
 - **Upgrade:** there's no fee, and you can use your new privileges right away by adding
